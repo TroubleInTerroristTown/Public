@@ -7,7 +7,7 @@ Current developers
 
 Previous developers/Authors of useful plugins
 ---
-- [whocodes](https://github.com/whocodes)
+- [jarromie (whocodes)](https://whocodes.tech/)
 - [good_live](https://github.com/good-live)
 - [Zipcore](https://github.com/Zipcore)
 - [Keplyx](https://github.com/Keplyx)
